@@ -1,0 +1,23 @@
+[
+    {
+      "title": "Portfolio-sivusto",
+      "img": "projekti1.jpg",
+      "text": "Responsiivinen portfolio Bootstrap 5 -frameworkilla."
+    },
+    {
+      "title": "Yrityssivusto",
+      "img": "projekti2.jpg",
+      "text": "Yrityksen verkkosivut modernilla ulkoasulla."
+    },
+    {
+      "title": "API-harjoitus",
+      "img": "projekti3.jpg",
+      "text": "Tietojen haku JSON-muodossa."
+    },
+    {
+      "title": "Lopputyö",
+      "img": "projekti4.jpg",
+      "text": "Opintojen lopputyö portfolioon."
+    }
+  ]
+  

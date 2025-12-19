@@ -1,0 +1,74 @@
+/* Yleinen sivun tausta ja fontti */
+body {
+  background-color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(16, 39, 58);
+}
+
+/* Hero-alue (sinulla container-fluid bg-primary) */
+.container-fluid.bg-primary {
+  margin-top: 56px; /* navbarin korkeus */
+}
+
+/* Otsikoiden väli */
+h2, h4 {
+  margin-bottom: 20px;
+}
+
+/* Portfolio / korttiosio */
+#portfolio {
+  margin-top: 50px;
+}
+
+/* Card-osio */
+#card-osio {
+  padding-top: 50px;
+}
+
+/* Kortit */
+.card {
+  height: 100%;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Kortin hover-efekti */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Kortin kuvat */
+
+
+/* Kortin otsikko */
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Kortin teksti */
+.card-text {
+  font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+  margin-top: 80px;
+}
+
+/* Muokkaa navbarin taustaväri */
+.navbar-custom {
+  background-color: #0a1b5e; /* Tumma harmaa, voit vaihtaa */
+}
+
+/* Muokkaa linkkien väriä */
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #ffffff; /* Keltainen teksti */
+}
+
+/* Muutetaan linkkien hover väriä */
+.navbar-custom .nav-link:hover {
+  color: #06fa1e; /* Valkoinen hoverissa */
+}
